@@ -1,11 +1,10 @@
- {| class="wikitable"
+{| class="wikitable"
 |-
 ! Priority
 ! Name
 ! User story
 ! Component
 ! Comment
-
 |-
 !colspan="5"|Source components 
 |-
@@ -18,7 +17,6 @@
 <li>A date-time option for cueing the output</li>
 <li>Option for automatic or manual release of documents</li>
 </ul>
-
 | 
 |-
 | 3
@@ -26,7 +24,6 @@
 | As a developer/tester, I want an external reference clock so that I can ensure documents are processed correctly
 | Output a date-time value
 | UTC?
-
 |-
 | 2
 | Teletext-to-part 3
@@ -55,7 +52,6 @@
 </ul>
 It will create a sequence of Part 3 documents from the Part 1 document and release them according to the options set by the user. 
 |TBC: cueing options.
-
 |-
 !colspan="5"|Processor components 
 |-
@@ -109,9 +105,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 <li>Convert a sequence of EBU-TT-Live documents to EBU-TT-D documents</li>
 <li>Optionally pass the the output to an MPEG DASH packager e.g. mp4box etc</li>
 </ul>
-
 |
-
 |-
 |5
 |Simple Part 3 consumer
@@ -124,8 +118,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 <li>Text view of text with begin and end times&nbsp;(processing the resolved begin and end times algorithm correctly according to the Part 3 specification)<br>
 </li>
 </ul>
-|&nbsp;
-
+|
 |-
 |4
 |Archiver
@@ -158,7 +151,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |Downstream validator
 |As a developer/playout service provider, I want to check that an EBU-TT Live document conforms to downstream requirements so that I know it will be successfully processed. 
 |This component will validate a document against metadata instructions (e.g., if intended for Teletext, check that the document conforms to line length constraint).
-|&nbsp; 
+| 
 |-
 !colspan="5"|Carriage components 
 |-
