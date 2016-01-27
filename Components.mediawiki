@@ -1,4 +1,4 @@
-{| class="wikitable"
+{| class="wikitable" style="font-size: 05em;"
 |-
 ! Priority
 ! Name
