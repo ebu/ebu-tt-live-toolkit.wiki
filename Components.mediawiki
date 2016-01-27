@@ -9,7 +9,7 @@ This page lists the components included in the interoperability kit, together wi
 
 {|
 |-
-! Priority
+! P
 ! Name
 ! User story
 ! Component
