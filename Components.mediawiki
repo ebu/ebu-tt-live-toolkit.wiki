@@ -18,7 +18,7 @@ This page lists the components included in the interoperability kit, together wi
 !colspan="5"|Source components 
 |-
 | 4
-| User input producer 
+| User input producer
 | As a developer/tester, I want a sequence of documents generated from text input so that I can develop/test an implementation against it.
 | This component will output a sequence of EBU-TT Live documents from user input. The UI will include the following elements:
 <ul>
