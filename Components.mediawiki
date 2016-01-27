@@ -1,10 +1,11 @@
-<ul>
-<li>These components were agreed in the group's face-to-face meeting in January 2016.</li>
-<li>Within each section (e.g. source, consumer), components are sorted in descending order of priority, as agreed at the meeting.</li>
-<li>Components that members asked to exclude from the open-source project are not included.</li>
-<li>There is an implied structure of abstract base classes that are instantiated as concrete classes to make the software do something. This structure also allows different concrete classes to be mixed together to generate different behaviours: for example the simple consumer receives a sequence and outputs basic details about the text that would be displayed and the times, and that could be instantiated against a concrete implementation of a receiver for any carriage specification - the combination creates a tool that can validate the behaviour for EBU-TT Live sequences carried via a single mechanism</li>
-<li>Specifications for carriers will be written in parallel with the development of carrier components.</li>
-</ul>
+This page lists the [[#Components|components]] included in the interoperability kit, together with implementation requirements. 
+*These components were agreed in the group's face-to-face meeting in January 2016.
+*Within each section (e.g. source, consumer), components are sorted in descending order of priority, as agreed at the meeting.
+* Components that members asked to exclude from the open-source project are not included.
+* There is an implied structure of abstract base classes that are instantiated as concrete classes to make the software do something. This structure also allows different concrete classes to be mixed together to generate different behaviours: for example the simple consumer receives a sequence and outputs basic details about the text that would be displayed and the times, and that could be instantiated against a concrete implementation of a receiver for any carriage specification - the combination creates a tool that can validate the behaviour for EBU-TT Live sequences carried via a single mechanism
+*Specifications for carriers will be written in parallel with the development of carrier components.
+
+== Components ==
 
 {|
 |-
@@ -178,4 +179,11 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |
 |}
 
-    
+== Implementation ==
+* Tests are required as part of the implementation to support test-driven development.
+* Components must allow extension points.
+* Use classes, not APIs. This is simpler to code and build even though it is ultimately less flexible.
+* Provide abstract classes. 
+* Python will be used. 
+* Encoding and decoding code should be symmetrical/similar so one can be inferred from the other
+  
