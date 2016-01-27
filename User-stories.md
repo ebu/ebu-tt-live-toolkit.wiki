@@ -1,4 +1,4 @@
-This is a list of all the user stories raised in the lead-up to the meeting, for future reference. The stories here do not necessarily correspond to the [components included in the project](/ebu/ebu-tt-live-toolkit/wiki/Components). 
+This is list of all the user stories raised in the lead-up to the face-to-face meeting in January 2016. It is for reference only - the stories here do not necessarily correspond to the [components included in the project](/ebu/ebu-tt-live-toolkit/wiki/Components). 
 
 1. As a developer/tester, I want a sequence of documents so that I can develop/test an implementation against it.
 1. As a developer/tester, I want to control the level of 'noise' and complexity in a stream of EBU-TT documents so that I can test my implementation against different scenarios.
