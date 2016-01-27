@@ -1,6 +1,5 @@
- {|
- |-
- ! Priority
+{|
+! Priority
  ! Name
  ! User story
  ! Component
