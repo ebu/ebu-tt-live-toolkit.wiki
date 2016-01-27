@@ -1,5 +1,4 @@
-
-    <table class="confluenceTable">
+<table class="confluenceTable">
         <tbody>
             <tr>
                 <th class="confluenceTh">#</th>
