@@ -1,8 +1,4 @@
-
-
-<ul><li>These are the components that were agreed in the F2F</li><li>Within each section (e.g. source, consumer), components are sorted in descending order of priority, as agreed at the F2F meeting (see photos of the boards in the attachments. Each green sticker is one priority point).</li><li>Components that members requested are excluded (red stickers) are not included in this roadmap.</li><li>There is an implied structure of abstract base classes that are instantiated as concrete classes to make the software do something. This structure also allows different concrete classes to be mixed together to generate different behaviours: for example the simple consumer receives a sequence and outputs basic details about the text that would be displayed and the times, and that could be instantiated against a concrete implementation of a receiver for any carriage specification - the combination creates a tool that can validate the behaviour for EBU-TT Live sequences carried via a single mechanism. &nbsp;</li><li>Specifications for carriers will be written in parallel with the development of carrier components.&nbsp;</li></ul>
-
-    {|
+{|
                 !Priority
                 !Name
                 !User story
@@ -185,3 +181,9 @@
                 |This adaptor will handle interfacing with<span style="color: rgb(37,37,37);">&nbsp;<a  href="https://tools.ietf.org/html/rfc6455" rel="nofollow" style="text-decoration: underline;">RFC 6455</a>                
                 |
 |}
+
+
+
+<ul><li>These are the components that were agreed in the F2F</li><li>Within each section (e.g. source, consumer), components are sorted in descending order of priority, as agreed at the F2F meeting (see photos of the boards in the attachments. Each green sticker is one priority point).</li><li>Components that members requested are excluded (red stickers) are not included in this roadmap.</li><li>There is an implied structure of abstract base classes that are instantiated as concrete classes to make the software do something. This structure also allows different concrete classes to be mixed together to generate different behaviours: for example the simple consumer receives a sequence and outputs basic details about the text that would be displayed and the times, and that could be instantiated against a concrete implementation of a receiver for any carriage specification - the combination creates a tool that can validate the behaviour for EBU-TT Live sequences carried via a single mechanism. &nbsp;</li><li>Specifications for carriers will be written in parallel with the development of carrier components.&nbsp;</li></ul>
+
+    
