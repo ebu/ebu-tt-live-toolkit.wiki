@@ -1,4 +1,4 @@
-This page lists the components included in the interoperability kit, together with [[Components#implementation-requirements|Implementation requirements]]. 
+This page lists the components included in the interoperability kit, together with their [[Components#implementation-requirements|Implementation requirements]]. 
 *These components were agreed in the group's face-to-face meeting in January 2016.
 *Within each section (e.g. source, consumer), components are sorted in descending order of priority, as agreed at the meeting.
 * Components that members asked to exclude from the open-source project are not included.
