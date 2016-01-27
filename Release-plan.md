@@ -1,1 +1,86 @@
-<table class="confluenceTable"><tbody><tr><th class="confluenceTh">#</th><th class="confluenceTh">Source</th><th colspan="1" class="confluenceTh"><span style="color: rgb(0,0,0);">Processor</span></th><th class="confluenceTh">Consumer</th><th colspan="1" class="confluenceTh">Validator</th><th colspan="1" class="confluenceTh">Carriage</th></tr><tr><td colspan="1" class="confluenceTd">0</td><td colspan="5" class="confluenceTd"><p>Assemble and brief the developers.</p><p>Write guidelines for contributors: explain the basic architecture, MVP, clarify what it is isn't.</p><p>Assign roles.</p><p>Create Github repository.</p></td></tr><tr><td class="confluenceTd">1</td><td class="confluenceTd"><p><span>Fixed input producer</span></p><p>Reference clock</p></td><td colspan="1" class="confluenceTd">&nbsp;</td><td class="confluenceTd"><span>Simple Part 3 consumer (XML validation)</span></td><td colspan="1" class="confluenceTd"><span>XSD</span></td><td colspan="1" class="confluenceTd">&nbsp;</td></tr><tr><td class="confluenceTd">2</td><td class="confluenceTd"><p><span>User input producer</span></p></td><td colspan="1" class="confluenceTd"><p>&nbsp;</p></td><td class="confluenceTd"><span><span>Simple Part 3 consumer (Semantic validation)</span></span></td><td colspan="1" class="confluenceTd">&nbsp;</td><td colspan="1" class="confluenceTd"><span><span>RTP carrier</span></span></td></tr><tr><td colspan="1" class="confluenceTd">3</td><td colspan="1" class="confluenceTd"><p><span>Part 1 cued</span></p></td><td colspan="1" class="confluenceTd"><p>Simple noise introducer</p></td><td colspan="1" class="confluenceTd"><span>EBU-TT-D encoder</span></td><td colspan="1" class="confluenceTd">&nbsp;</td><td colspan="1" class="confluenceTd"><span>WebSocket carrier</span></td></tr><tr><td class="confluenceTd">4</td><td class="confluenceTd"><p>Teletext-to-Part 3</p></td><td colspan="1" class="confluenceTd"><p>Complex noise introducer</p><p>Handover node</p></td><td class="confluenceTd">&nbsp;</td><td colspan="1" class="confluenceTd">Downstream validator</td><td colspan="1" class="confluenceTd">&nbsp;</td></tr><tr><td colspan="1" class="confluenceTd">5</td><td colspan="1" class="confluenceTd"><p>&nbsp;</p></td><td colspan="1" class="confluenceTd"><p>Switcher node</p><p><span>&nbsp;</span>Distributor node</p><p><span>Delay node</span></p></td><td colspan="1" class="confluenceTd"><span>Archiver</span></td><td colspan="1" class="confluenceTd">&nbsp;</td><td colspan="1" class="confluenceTd"><p>SDI carrier</p></td></tr></tbody></table>
+
+    <table class="confluenceTable">
+        <tbody>
+            <tr>
+                <th class="confluenceTh">#</th>
+                <th class="confluenceTh">Source</th>
+                <th colspan="1" class="confluenceTh"><span style="color: rgb(0,0,0);">Processor</span></th>
+                <th class="confluenceTh">Consumer</th>
+                <th colspan="1" class="confluenceTh">Validator</th>
+                <th colspan="1" class="confluenceTh">Carriage</th>
+            </tr>
+            <tr>
+                <td colspan="1" class="confluenceTd">0</td>
+                <td colspan="5" class="confluenceTd">
+                    <p>Assemble and brief the developers.</p>
+                    <p>Write guidelines for contributors: explain the basic architecture, MVP, clarify what it is isn't.</p>
+                    <p>Assign roles.</p>
+                    <p>Create Github repository.</p>
+                </td>
+            </tr>
+            <tr>
+                <td class="confluenceTd">1</td>
+                <td class="confluenceTd">
+                    <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#fixed-input-producer">Fixed input producer</a></span></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#reference-clock">Reference clock</a></p>
+                </td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+                <td class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#simple-part-3-consumer">Simple Part 3 consumer (XML validation)</a></span></td>
+                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#xsd">XSD</a></span></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+            </tr>
+            <tr>
+                <td class="confluenceTd">2</td>
+                <td class="confluenceTd">
+                    <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#user-input-producer">User input producer</a></span></p>
+                </td>
+                <td colspan="1" class="confluenceTd">
+                    <p>&nbsp;</p>
+                </td>
+                <td class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#semantic-validator">Simple Part 3 consumer (Semantic validation)</a></span></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#rtp-carrier">RTP carrier</a></span></td>
+            </tr>
+            <tr>
+                <td colspan="1" class="confluenceTd">3</td>
+                <td colspan="1" class="confluenceTd">
+                    <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#part-1-cued">Part 1 cued</a></span></p>
+                </td>
+                <td colspan="1" class="confluenceTd">
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#simple-noise-introducer">Simple noise introducer</a></p>
+                </td>
+                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#ebu-tt-d-encoder">EBU-TT-D encoder</a></span></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#websocket-carrier">WebSocket carrier</a></span></td>
+            </tr>
+            <tr>
+                <td class="confluenceTd">4</td>
+                <td class="confluenceTd">
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#teletext-to-part-3">Teletext-to-Part 3</a></p>
+                </td>
+                <td colspan="1" class="confluenceTd">
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#complex-noise-introducer">Complex noise introducer</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#handover-node">Handover node</a></p>
+                </td>
+                <td class="confluenceTd">&nbsp;</td>
+                <td colspan="1" class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#downstream-validator">Downstream validator</a></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+            </tr>
+            <tr>
+                <td colspan="1" class="confluenceTd">5</td>
+                <td colspan="1" class="confluenceTd">
+                    <p>&nbsp;</p>
+                </td>
+                <td colspan="1" class="confluenceTd">
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#switcher-node">Switcher node</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#distributor-node"><span>&nbsp;</span>Distributor node</a></p>
+                    <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#delay-node">Delay node</a></span></p>
+                </td>
+                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#archiver">Archiver</a></span></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
+                <td colspan="1" class="confluenceTd">
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#sdi-carrier">SDI carrier</a></p>
+                </td>
+            </tr>
+        </tbody>
+    </table>
