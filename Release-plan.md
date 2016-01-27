@@ -1,3 +1,5 @@
+Below is the release plan for the EBU-TT Live interoperability toolkit. For details about the components and implementation details, please see the [[Components]] page.  
+
 <table class="confluenceTable">
         <tbody>
             <tr>
