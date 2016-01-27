@@ -38,9 +38,9 @@
 | As a broadcaster, I want to convert subtitles in teletext format to EBU-TT Live documents so that I can use legacy systems
 | This component will take as its input teletext and output EBU-TT Live documents. The input can be one of:
 <ul>
-<li><span style="color: rgb(0,0,0);">A data feed</li>
-<li><span style="color: rgb(0,0,0);">Teletext in VBI</li>
-<li><span style="color: rgb(0,0,0);">Teletext in VANC</li>
+<li>A data feed</li>
+<li>Teletext in VBI</li>
+<li>Teletext in VANC</li>
 </ul>
 |
 |-
@@ -123,19 +123,15 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 <li>Subscribe to a source </li>
 <li>Validation of EBUT-TT Live documents (XML and Semantic)</li>
 <li>'Validator only mode' option</li>
-<li>Text view of text with begin and end times&nbsp;(processing the resolved begin and end times algorithm correctly according to the Part 3 specification)<br>
-</li>
+<li>Text view of text with begin and end times&nbsp;(processing the resolved begin and end times algorithm correctly according to the Part 3 specification)</li>
 </ul>
 |
 |-
 |4
 |Archiver
 |As a broadcaster/access services provider, I want to archive EBU-TT Live documents so that I can I can reuse and distribute them after live transmission as a single Part 1 document.
-|This is an archiver node. This component will assemble a sequence of EBU-TT-Live documents into a single EBU-TT part 1 document. It will extend the Simple Part 3 Consumer and be able to handle:
-<ul>
-<li>'Noisy' source (e.g. missing documents, overlapping time codes)</li>
-</ul> 
-|&nbsp; 
+|This is an archiver node. This component will assemble a sequence of EBU-TT-Live documents into a single EBU-TT part 1 document. It will extend the Simple Part 3 Consumer and be able to handle a 'noisy' source (e.g. missing documents, overlapping time codes)
+|
 |-
 !colspan="5"|Validator components 
 |-
