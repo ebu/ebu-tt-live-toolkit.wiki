@@ -5,7 +5,7 @@ This page lists the [[#Components|components]] included in the interoperability 
 * There is an implied structure of abstract base classes that are instantiated as concrete classes to make the software do something. This structure also allows different concrete classes to be mixed together to generate different behaviours: for example the simple consumer receives a sequence and outputs basic details about the text that would be displayed and the times, and that could be instantiated against a concrete implementation of a receiver for any carriage specification - the combination creates a tool that can validate the behaviour for EBU-TT Live sequences carried via a single mechanism
 *Specifications for carriers will be written in parallel with the development of carrier components.
 
-== Components ==
+==Components==
 
 {|
 |-
