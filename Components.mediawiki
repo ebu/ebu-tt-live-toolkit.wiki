@@ -112,7 +112,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |This component will:
 <ul>
 <li>Convert a sequence of EBU-TT-Live documents to EBU-TT-D documents</li>
-<li>Optionally pass the the output to an MPEG DASH packager e.g. mp4box etc</li>
+<li>Optionally pass the output to an MPEG DASH packager e.g. mp4box etc</li>
 </ul>
 |
 |-
