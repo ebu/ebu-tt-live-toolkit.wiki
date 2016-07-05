@@ -14,7 +14,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd">0</td>
                 <td colspan="5" class="confluenceTd">
                     <p>Assemble and brief the developers.</p>
-                    <p>Write guidelines for contributors: explain the basic architecture, MVP, clarify what it is isn't.</p>
+                    <p>Write guidelines for contributors: explain the basic architecture, MVP, clarify what it isn't.</p>
                     <p>Assign roles.</p>
                     <p>Create Github repository.</p>
                 </td>
