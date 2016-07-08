@@ -20,7 +20,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 </td>
             </tr>
             <tr>
-                <td class="confluenceTd">1</td>
+                <td class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/1">1</a></td>
                 <td class="confluenceTd">
                     <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#fixed-input-producer">Fixed input producer</a></span></p>
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#reference-clock">Reference clock</a></p>
@@ -31,7 +31,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd">&nbsp;</td>
             </tr>
             <tr>
-                <td class="confluenceTd">2</td>
+                <td class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/2">2</a></td>
                 <td class="confluenceTd">
                     <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#user-input-producer">User input producer</a></span></p>
                 </td>
@@ -43,7 +43,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#rtp-carrier">RTP carrier</a></span></td>
             </tr>
             <tr>
-                <td colspan="1" class="confluenceTd">3</td>
+                <td colspan="1" class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/3">3</a></td>
                 <td colspan="1" class="confluenceTd">
                     <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#part-1-cued">Part 1 cued</a></span></p>
                 </td>
@@ -55,7 +55,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#websocket-carrier">WebSocket carrier</a></span></td>
             </tr>
             <tr>
-                <td class="confluenceTd">4</td>
+                <td class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/4">4</a></td>
                 <td class="confluenceTd">
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#teletext-to-part-3">Teletext-to-Part 3</a></p>
                 </td>
@@ -68,7 +68,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd">&nbsp;</td>
             </tr>
             <tr>
-                <td colspan="1" class="confluenceTd">5</td>
+                <td colspan="1" class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/5">5</a></td>
                 <td colspan="1" class="confluenceTd">
                     <p>&nbsp;</p>
                 </td>
