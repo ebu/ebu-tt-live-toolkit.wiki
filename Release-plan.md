@@ -40,7 +40,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 </td>
                 <td class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#semantic-validator">Simple Part 3 consumer (Semantic validation)</a></span></td>
                 <td colspan="1" class="confluenceTd">&nbsp;</td>
-                <td colspan="1" class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#rtp-carrier">RTP carrier</a></span></td>
+                <td colspan="1" class="confluenceTd">&nbsp;</td>
             </tr>
             <tr>
                 <td colspan="1" class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/3">3</a></td>
@@ -81,6 +81,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td colspan="1" class="confluenceTd">&nbsp;</td>
                 <td colspan="1" class="confluenceTd">
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#sdi-carrier">SDI carrier</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#rtp-carrier">RTP carrier</a></p>
                 </td>
             </tr>
         </tbody>
