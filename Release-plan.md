@@ -34,10 +34,9 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td class="confluenceTd"><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/2">2</a></td>
                 <td class="confluenceTd">
                     <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#user-input-producer">User input producer</a></span></p>
-                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#distributor-node"><span>&nbsp;</span>Distributor node</a></p>
                 </td>
                 <td colspan="1" class="confluenceTd">
-                    <p>&nbsp;</p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#distributor-node"><span>&nbsp;</span>Distributor node</a></p>
                 </td>
                 <td class="confluenceTd"><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#semantic-validator">Simple Part 3 consumer (Semantic validation)</a></span></td>
                 <td colspan="1" class="confluenceTd">&nbsp;</td>
