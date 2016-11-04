@@ -9,27 +9,27 @@ The following "Relationship to parent" values are used to describe the interpret
 * overwrites - an attribute overwrites the value of the style inherited from the parent element
 * multiplies - an attribute modifies (by multiplication) the value of the style inherited from the parent element; this only applies to percentage values of the `fontSize` attribute
 
-|Attribute|Initial|Inherited|Relationship to parent|Applicable to|
-|---------|-------|---------|----------------------|-------------|
-|`backgroundColor`|`transparent`|no|none|`body div p region span`|
-|`color`|n/a|yes|overwrites|`span`|
-|`direction`|`ltr`|yes|overwrites|`p span`|
-|`displayAlign`|`before`|no|none|`region`|
-|`extent`|`auto`|no|none|`tt region`|
-|`fontFamily`|`default`|yes|overwrites|`span`|
-|`fontSize`|`1c`|yes|overwrites unless %; if % then multiplies parent|`span`|
-|`fontStyle`|`normal`|yes|overwrites|`span`|
-|`fontWeight`|`normal`|yes|overwrites|`span`|
-|`lineHeight`|`normal`|yes|overwrites|`p`|
-|`linePadding`|`0c`|yes|overwrites|`body div p`|
-|`multiRowAlign`|`auto`|yes|overwrites|`p`|
-|`origin`|`auto`|no|none|`region`|
-|`overflow`|`hidden`|no|none|`region`|
-|`padding`|`0px`|no|none|`region p`|
-|`showBackground`|`always`|no|none|`region`|
-|`textAlign`|`start`|yes|overwrites|`p`|
-|`textDecoration`|`none`|yes|overwrites|`span`|
-|`unicodeBidi`|`normal`|no|none|`p span`|
-|`wrapOption`|`wrap`|yes|overwrites|`span`|
-|`writingMode`|`lrtb`|no|none|`region`|
+|Attribute|Initial|Inherited|Relationship to parent|Applicable to|May be specified on|
+|---------|-------|---------|----------------------|-------------|-------------------|
+|`backgroundColor`|`transparent`|no|none|`body div p region span`|`style`|
+|`color`|n/a|yes|overwrites|`span`|`style`|
+|`direction`|`ltr`|yes|overwrites|`p span`|`style`|
+|`displayAlign`|`before`|no|none|`region`|`region`|
+|`extent`|`auto`|no|none|`tt region`|`tt`, `region`|
+|`fontFamily`|`default`|yes|overwrites|`span`|`style`|
+|`fontSize`|`1c`|yes|overwrites unless %; if % then multiplies parent|`span`|`style`|
+|`fontStyle`|`normal`|yes|overwrites|`span`|`style`|
+|`fontWeight`|`normal`|yes|overwrites|`span`|`style`|
+|`lineHeight`|`normal`|yes|overwrites|`p`|`style`|
+|`linePadding`|`0c`|yes|overwrites|`body div p`|`style`|
+|`multiRowAlign`|`auto`|yes|overwrites|`p`|`style`|
+|`origin`|`auto`|no|none|`region`|`region`|`region`|
+|`overflow`|`hidden`|no|none|`region`|`region`|
+|`padding`|`0px`|no|none|`region p`|`region`, `style`|
+|`showBackground`|`always`|no|none|`region`|`region`|
+|`textAlign`|`start`|yes|overwrites|`p`|`style`|
+|`textDecoration`|`none`|yes|overwrites|`span`|`style`|
+|`unicodeBidi`|`normal`|no|none|`p span`|`style`|
+|`wrapOption`|`wrap`|yes|overwrites|`span`|`style`|
+|`writingMode`|`lrtb`|no|none|`region`|`region`|
 
