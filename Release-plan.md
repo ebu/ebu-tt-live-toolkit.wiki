@@ -42,7 +42,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td>&nbsp;</td>
             </tr>
             <!-- Release 3 -->
-            <tr>
+            <tr style="border-bottom:3px solid black;">
                 <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/3">3</a></td>
                 <td>                    
                 </td>
