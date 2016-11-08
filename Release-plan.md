@@ -52,7 +52,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 <td>&nbsp;</td>
                 <td><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#websocket-carrier">WebSocket carrier</a></span></td>
             </tr>
-<tr><td colspan="6"><hr/></td></tr>
+
             <!-- Release 4 -->
             <tr>
                 <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/4">4</a></td>
@@ -69,6 +69,7 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
             <td>
                 </td>
             </tr>
+<tr><td colspan="6"><hr/></td></tr>
             <!-- Release 5 -->
             <tr>
                 <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/5">5</a>
