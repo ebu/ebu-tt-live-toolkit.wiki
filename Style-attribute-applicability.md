@@ -25,7 +25,7 @@ The following "Relationship to parent" values are used to describe the interpret
 |`multiRowAlign`|`auto`|yes|overwrites|`p`|`style`|
 |`origin`|`auto`|no|none|`region`|`region`|`region`|
 |`overflow`|`hidden`|no|none|`region`|`region`|
-|`padding`|`0px`|no|none|`region p`|`region`, `style`|
+|`padding`|`0px`|no|none|`region p span`|`region`, `style`|
 |`showBackground`|`always`|no|none|`region`|`region`|
 |`textAlign`|`start`|yes|overwrites|`p`|`style`|
 |`textDecoration`|`none`|yes|overwrites|`span`|`style`|
