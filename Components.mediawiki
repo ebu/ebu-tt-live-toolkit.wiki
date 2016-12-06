@@ -90,13 +90,13 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |3
 |=====Buffer Delay node=====
 |As a playout service provider, I want to add a delay to the emission of documents so that I can synchronise subtitles with audio.
-|This node will simply hold on to documents and release them at the end of the delay period in the same order that they arrived (FIFO). This node will not modify the documents in any way. The delay will be fixed. Negative values are not allowed.
+|This node will simply hold on to documents and release them at the end of the delay period in the same order that they arrived (FIFO). This node will not modify the documents in any way. The delay will be fixed. Negative delay values are not allowed.
 |
 |-
 |3
 |=====Retiming Delay node=====
-|As a playout service provider, I want to add a delay to the timings in documents so that I can delaye the timings of subtitles.
-|This node modifies timings within the document. Implicitly timed documents are made explicit. Negative values are not allowed.
+|As a playout service provider, I want to add a delay to the timings in documents so that I can delay the timings of subtitles.
+|This node modifies timings within the document. Implicitly timed documents are made explicit for non-zero delay values. Negative delay values are not allowed.
 |
 |-
 |3
