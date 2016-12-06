@@ -36,31 +36,27 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 </td>
                 <td>
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#distributor-node"><span>&nbsp;</span>Distributor node</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#buffer-delay-node">Buffer delay node</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#retiming-delay-node">Retiming delay node</a></p>
+
                 </td>
-                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#semantic-validator">Simple Part 3 consumer (Semantic validation)</a></td>
+                <td>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#semantic-validator">Simple Part 3 consumer (Semantic validation)</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#ebu-tt-d-encoder">EBU-TT-D encoder</a>
+                    </p></td>
                 <td>&nbsp;</td>
-                <td>&nbsp;</td>
+                <td>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#websocket-carrier">WebSocket carrier</a></p>
+                </td>
             </tr>
+
             <!-- Release 3 -->
             <tr>
                 <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/3">3</a></td>
                 <td>                    
                 </td>
                 <td>
-                </td>
-                <td><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#ebu-tt-d-encoder">EBU-TT-D encoder</a></span></td>
-                <td>&nbsp;</td>
-                <td><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#websocket-carrier">WebSocket carrier</a></span></td>
-            </tr>
-
-            <!-- Release 4 -->
-            <tr>
-                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/4">4</a></td>
-                <td>                    
-                </td>
-                <td>
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#handover-node">Handover node</a></p>
-                    <p><span><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#delay-node">Delay node</a></span></p>
                 </td>
                 <td>
                 </td>
@@ -69,10 +65,13 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
             <td>
                 </td>
             </tr>
-<tr><td colspan="6"><hr/></td></tr>
-            <!-- Release 5 -->
+
+<tr>
+    <td colspan="6"><hr/></td>
+</tr>
+            <!-- Release 4 -->
             <tr>
-                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/5">5</a>
+                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/4">4</a>
                 </td>
                 <td>
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#part-1-cued">Part 1 cued</a></p>
@@ -88,9 +87,9 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                                 <td>
                 </td>
             </tr>
-            <!-- Release 6 -->
+            <!-- Release 5 -->
             <tr>
-                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/6">6</a></td>
+                <td><a href="https://github.com/ebu/ebu-tt-live-toolkit/milestone/5">5</a></td>
                 <td>
                 </td>
                 <td>
