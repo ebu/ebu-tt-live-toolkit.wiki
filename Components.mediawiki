@@ -96,7 +96,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |3
 |=====Retiming Delay node=====
 |As a playout service provider, I want to add a delay to the timings in documents so that I can delaye the timings of subtitles.
-|This node modifies timings within within the document. Implicitly timed documents are made explicit. Negative values are not allowed.
+|This node modifies timings within the document. Implicitly timed documents are made explicit. Negative values are not allowed.
 |
 |-
 |3
