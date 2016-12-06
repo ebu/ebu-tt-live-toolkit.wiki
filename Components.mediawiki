@@ -100,6 +100,18 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |
 |-
 |3
+|=====Buffer Variable Delay node=====
+|As a playout service provider, I want to add a variable delay to the emission of documents so that I can synchronise variable speed subtitles with audio.
+|This node will hold on to documents and release them at the end of the delay period in the same order that they arrived (FIFO). This node will not modify the documents in any way. The delay will be fixed. Negative delay values are not allowed. 
+|TBC: logic for handling cueued documents when the delay decreses.  
+|-
+|3
+|=====Retiming Variable Delay node=====
+|As a playout service provider, I want to add a variable delay to the timings in documents so that I can delay the timings of subtitles by variable amount.
+|This node modifies timings within the document. Implicitly timed documents are made explicit for non-zero delay values. Negative delay values are not allowed.
+|
+|-
+|3
 |=====Switcher node=====
 |As a playout service provider, I want to switch between multiple sequences so that I can choose which sequence is output. 
 |This will be a source switching node. 
