@@ -57,6 +57,9 @@ Below is the release plan for the EBU-TT Live interoperability toolkit. For deta
                 </td>
                 <td>
                     <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#handover-node">Handover node</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#buffer-variable-delay-node">Buffer variable delay node</a></p>
+                    <p><a href="https://github.com/ebu/ebu-tt-live-toolkit/wiki/Components#retiming-variable-delay-node">Retiming variable delay node</a></p>
+
                 </td>
                 <td>
                 </td>
