@@ -2,8 +2,8 @@
 This page lists conversion requirements for an encoder of EBU-TT Part 3 documents into EBU-TT-D documents for distribution.
 
 The conversion requirements are based on the conformance requirements referenced in:
-- Conformance Requirements list for EBU-TT Part 3 Tech 3370 (R-prefixed number)
-- EBU 3350, 3370 & 3380 conformance requirements (E-prefixed number)
+- [Conformance Requirements list for EBU-TT Part 3 Tech 3370](https://github.com/ebu/ebu-tt-live-toolkit/blob/master/testing/SPEC-CONFORMANCE.md) (R-prefixed number)
+- [EBU 3350, 3370 & 3380 conformance requirements](https://github.com/ebu/ebu-tt-live-toolkit/wiki/EBU-Tech-3350,-3370-&-3380-conformance-requirements) (E-prefixed number)
 
 |#|Reference|Conversion requirement|Release|Notes|
 |---|---|---|---|---|
