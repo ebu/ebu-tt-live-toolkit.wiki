@@ -115,6 +115,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |=====Switcher node=====
 |As a playout service provider, I want to switch between multiple sequences so that I can choose which sequence is output. 
 |This will be a source switching node. 
+|
 |-
 |3
 |=====Distributor node=====
