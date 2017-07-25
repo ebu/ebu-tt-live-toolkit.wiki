@@ -1,4 +1,4 @@
-When a processing node combines multiple Part 3 documents, it has to deal with style and region definitions in each document. The first step is simply to preserve all of the input definition and to prefix their names with the sequence number so that the ID remains unique. Next, the de-duplicator examines the definitions of the styles and regions in the combined document. When it finds identical definitions it merges them and then fixes any references to styles that have been merged.
+When a processing node combines multiple Part 3 documents, it has to deal with the style and region definitions within each of the input documents. The first step is simply to preserve all of the definition and to prefix their identifier with the sequence number to ensure they are unique. Next, the de-duplicator examines the definitions of the styles and regions in the combined document. When it finds identical definitions it merges them and then fixes any references to styles that have been merged.
 
 For example, the re-segmenter outputs a document with these (simplified) styles:
 ```xml
@@ -7,7 +7,7 @@ For example, the re-segmenter outputs a document with these (simplified) styles:
 <style xml:id="seq1236_style3" style="seq1234_style2" />
 <style xml:id="seq1237_style4" tts:color="lime" tts:fontSize="10px 20px" tts:backgroundColor="black" />
 ```
-In this case, the first three styles will be merged. The fourth style will not be merged even if the font size specified in pixels is equal to the font size specified in cells.
+In this case, the first three styles will be merged because their definitions are functionally identical. The fourth style will not be merged even if the size of the font computed in pixels is equal to the size specified in cells.
 
 This can get quite complicated and tricky to test, so for each scenario a separate Part 3 document was created. Below is a list of tested scenarios. 
 
