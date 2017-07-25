@@ -123,6 +123,12 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |This will be a distributor node.
 |Depending on carriage spec this may not be needed: for example the WebSocket protocol offers this natively since connections can be made from multiple destination nodes to the same source node. 
 |-
+|N/A
+|=====De-duplicator=====
+|As a processor of EBU-TT Live documents, When I combine several documents, I want to merge identical styles and regions so that I output cleaner documents.  
+|This is a helper component. Merging is based on declaration (attributes) not computation, i.e. if two styles/regions have different declarations that result in identical rendering they are not merged.
+|
+|-
 !colspan="5"|Consumer components 
 |-
 |6
