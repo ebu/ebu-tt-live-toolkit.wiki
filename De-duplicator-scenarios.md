@@ -20,7 +20,7 @@ This can get quite complicated and tricky to test, so for each scenario a separa
 |*1Sty1RegionWithOneStyleAttr | | No change |
 |*3DupSty3DupRegAllAttsSpecified | | 1 style 1 region |
 | EL | |
-|6Styl3Dup6Reg3dup1AttEach | |4 styles, 4 regions |
+|6Sty3Dup6Reg3DupForeignNamespace | |4 styles, 4 regions |
 |1Sty1Reg4DupAtts | | 1 style, 1 region with deduped style attributes |
 |3DupStyleRefs|`div style="s1" style="s2" style="s3"` when styles are duplicate| 1 style attribute |
 |NoDupStyNoDupReg| | No changes |
