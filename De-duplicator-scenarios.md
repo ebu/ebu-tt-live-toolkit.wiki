@@ -13,15 +13,14 @@ This can get quite complicated and tricky to test, so for each scenario a separa
 
 |Test Doc | Expected Output|
 |---------|----------------|
-|Only 1 attr for each style/region | e.g. 6 styles go in – 3 are duplicates, so 4 styles output|
-|Style attrs in region | Style attrs to be matched, and duplicate regions removed|
-|Different inline styles | Keeps document the same|
-|Same inline styles | e.g. an inline style has 4 styles and 3 are duplicates – 2 are supposed to be output|
-|No duplicate styles | No changes to document|
-|No styles | No changes|
-|Body, div, p and span with styles | Apply deduplication if needed|
-|No duplicate regions | No changes|
-|No regions | No changes|
-|All available attrs with values tested against variations with changes attrs or none | |
-|No styles and no regions | No changes|
-  
+|*NoStyleNoRegion | No changes|
+|*NoStylesOneRegion | No changes |
+|*OneStyleNoRegions | No changes |
+|*OneStyleOneRegion | No changes |
+|*1Sty1RegionWithOneStyleAttr | No change |
+|*3DupSty3DupRegAllAttsSpecified | 1 style 1 region |
+| EL | |
+|6Styl3Dup6Reg3dup1AttEach |4 styles, 4 regions |
+|1Sty1Reg4DupAtts | 1 style, 1 region with deduped style attributes |
+|DupStyleRefs|e.g. `div style="s1" style="s2"` when s1 and s2 are duplicate|
+|NoDupStyNoDupReg| No changes to document|
