@@ -11,16 +11,16 @@ In this case, the first three styles will be merged because their definitions ar
 
 This can get quite complicated and tricky to test, so for each scenario a separate Part 3 document was created. Below is a list of tested scenarios. 
 
-|Test Doc | Expected Output|
-|---------|----------------|
-|*NoStyleNoRegion | No changes|
-|*NoStylesOneRegion | No changes |
-|*OneStyleNoRegions | No changes |
-|*OneStyleOneRegion | No changes |
-|*1Sty1RegionWithOneStyleAttr | No change |
-|*3DupSty3DupRegAllAttsSpecified | 1 style 1 region |
+|Test Doc | Example scenario | Expected Output|
+|---------|------------------|----------------|
+|*NoStyleNoRegion | | No changes|
+|*NoStylesOneRegion | | No changes |
+|*OneStyleNoRegions | | No changes |
+|*OneStyleOneRegion | | No changes |
+|*1Sty1RegionWithOneStyleAttr | | No change |
+|*3DupSty3DupRegAllAttsSpecified | | 1 style 1 region |
 | EL | |
-|6Styl3Dup6Reg3dup1AttEach |4 styles, 4 regions |
-|1Sty1Reg4DupAtts | 1 style, 1 region with deduped style attributes |
-|DupStyleRefs|e.g. `div style="s1" style="s2"` when s1 and s2 are duplicate|
-|NoDupStyNoDupReg| No changes to document|
+|6Styl3Dup6Reg3dup1AttEach | |4 styles, 4 regions |
+|1Sty1Reg4DupAtts | | 1 style, 1 region with deduped style attributes |
+|3DupStyleRefs|`div style="s1" style="s2" style="s3"` when styles are duplicate| 1 style attribute |
+|NoDupStyNoDupReg| | No changes |
