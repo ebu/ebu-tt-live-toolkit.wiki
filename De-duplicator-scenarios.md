@@ -13,13 +13,14 @@ This can get quite complicated and tricky to test, so for each scenario a separa
 
 |Test Doc | Example scenario | Expected Output|
 |---------|------------------|----------------|
-|*NoStyleNoRegion | | No changes|
-|*NoStylesOneRegion | | No changes |
-|*OneStyleNoRegions | | No changes |
-|*OneStyleOneRegion | | No changes |
-|*1Sty1RegionWithOneStyleAttr | | No change |
-|*3DupSty3DupRegAllAttsSpecified | | 1 style 1 region |
+|*NoStyleNoRegion | No changes|
+|*NoStylesOneRegion |No changes |
+|*OneStyleNoRegions | No changes |
+|*OneStyleOneRegion | No changes |
+|*1Sty1RegionWithOneStyleAttr | No change |
+|*3DupSty3DupRegAllAttsSpecified | 1 style 1 region |
 | EL | |
-|*6Sty3Dup6Reg3DupForeignNamespace | |4 styles, 4 regions |
-|*1Sty1Reg4DupAtts | | 1 style, 1 region with deduped style attributes |
-|NoDupStyNoDupReg| | No changes |
+|*6Sty3Dup6Reg3DupForeignNamespace |4 styles, 4 regions |
+|*1Sty1Reg4DupAtts | 1 style, 1 region with deduped style attributes |
+|*NoDupStyNoDupReg| No changes |
+|2DupSty2DupRegRefs| content elements references changed |
