@@ -23,4 +23,4 @@ This can get quite complicated and tricky to test, so for each scenario a separa
 |*6Sty3Dup6Reg3DupForeignNamespace |4 styles, 4 regions |
 |*1Sty1Reg4DupAtts | 1 style, 1 region with deduped style attributes |
 |*NoDupStyNoDupReg| No changes |
-|2DupSty2DupRegRefs| content elements references changed |
+|3DupSty3DupRegRefs| content elements references changed |
