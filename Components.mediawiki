@@ -129,6 +129,12 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |This is a helper component. Merging is based on declaration (attributes) not computation, i.e. if two styles/regions have different declarations that result in identical rendering they are not merged. See [[De-duplicator-scenarios]].
 |
 |-
+|N/A
+|=====Denester=====
+|As a processor of EBU-TT Live documents, When I receive a document which contains nested `div` or `span` elements, I want to flatten them so that I output documents that conform to the non-nesting requirements of EBU-TT-D (for example).  
+|This is a helper component. Denesting attempts to preserve the computed styles of the output elements, as well as the ordering of content. Elements whose specified `region` attribute differs from that of an ancestor element are discarded.
+|
+|-
 !colspan="5"|Consumer components 
 |-
 |6
