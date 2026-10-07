@@ -26,7 +26,7 @@ This page lists the components included in the interoperability kit, together wi
 <li>A date-time option for cueing the output</li>
 <li>Option for automatic or manual release of documents</li>
 </ul>
-| 
+| Built
 |-
 | 3
 | =====Reference clock=====
@@ -49,7 +49,7 @@ This page lists the components included in the interoperability kit, together wi
 |=====Fixed input producer=====
 |As a developer/tester, I want a sequence of EBU-TT Live documents generated automatically so that I can develop/test an implementation against it without the need to input text.
 |This component will take no input and provide no options. It will generate a sequence from a hard-coded text source (e.g. 'Lorem ipsum').
-|
+| Built
 |-
 |2
 |=====Part 1 cued=====
@@ -85,19 +85,19 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |=====Handover node=====
 |As a subtitle provider/broadcaster, I want to combine documents from alternating respeakers/stenographers into a single EBU-TT live stream 
 |This component will implement Handover Management functionality to funnel sequences from 2 or more sources and combine them into a single EBU-TT Live sequence for sending downstream.
-| 
+|Built
 |-
 |3
 |=====Buffer Delay node=====
 |As a playout service provider, I want to add a delay to the emission of documents so that I can synchronise subtitles with audio.
 |This node will simply hold on to documents and release them at the end of the delay period in the same order that they arrived (FIFO). This node will not modify the documents in any way. The delay will be fixed. Negative delay values are not allowed.
-|
+|Built
 |-
 |3
 |=====Retiming Delay node=====
 |As a playout service provider, I want to add a delay to the timings in documents so that I can delay the timings of subtitles.
 |This node modifies timings within the document. Implicitly timed documents are made explicit for non-zero delay values. Negative delay values are not allowed.
-|
+|Built
 |-
 |3
 |=====Buffer Variable Delay node=====
@@ -127,13 +127,13 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |=====De-duplicator=====
 |As a processor of EBU-TT Live documents, When I combine several documents, I want to merge identical styles and regions so that I output cleaner documents.  
 |This is a helper component. Merging is based on declaration (attributes) not computation, i.e. if two styles/regions have different declarations that result in identical rendering they are not merged. See [[De-duplicator-scenarios]].
-|
+|Built
 |-
 |N/A
 |=====Denester=====
 |As a processor of EBU-TT Live documents, When I receive a document which contains nested `div` or `span` elements, I want to flatten them so that I output documents that conform to the non-nesting requirements of EBU-TT-D (for example).  
 |This is a helper component. Denesting attempts to preserve the computed styles of the output elements, as well as the ordering of content. Elements whose specified `region` attribute differs from that of an ancestor element are discarded.
-|
+|Built
 |-
 !colspan="5"|Consumer components 
 |-
@@ -145,7 +145,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 <li>Convert a sequence of EBU-TT-Live documents to EBU-TT-D documents</li>
 <li>Optionally pass the output to an MPEG DASH packager e.g. mp4box etc</li>
 </ul>
-|
+|Built
 |-
 |5
 |=====Simple Part 3 consumer=====
@@ -157,7 +157,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 <li>'Validator only mode' option</li>
 <li>Text view of text with begin and end times&nbsp;(processing the resolved begin and end times algorithm correctly according to the Part 3 specification)</li>
 </ul>
-|
+|Partially built
 |-
 |4
 |=====Archiver=====
@@ -181,7 +181,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |=====XSD=====
 |As a developer/playout service provider, I want to validate EBUT-TT Live documents so that I know if they are valid XML
 |This is a an XSD for validating a single EBU-TT part 3 document.
-|The validation against the XSD will be done in the Simple part 3 consumer. 
+|The validation against the XSD will be done in the Simple part 3 consumer. This has been built.
 |-
 |1
 |=====Downstream validator=====
@@ -207,7 +207,7 @@ It will create a sequence of Part 3 documents from the Part 1 document and relea
 |=====WebSocket carrier=====
 |As a playout service provider, I want to carry EBU-TT Live documents using the WebSocket protocol so that I can use in EBU-TT Live over TCP.
 |This adaptor will handle interfacing with<span style="color: rgb(37,37,37);">&nbsp;<a href="https://tools.ietf.org/html/rfc6455" rel="nofollow" style="text-decoration: underline;">RFC 6455</a> 
-|
+|Built
 |}
 
 ==Implementation requirements==
